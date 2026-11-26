@@ -16,6 +16,7 @@ from the hardware and prove it with automated tests.
 | [SolarWatch](https://github.com/Shlok337/solarwatch-energy-monitor) | Solar battery monitor: live V/A/W/Wh on an LCD and a phone, low-battery cut-off with hysteresis, overcurrent trip | 28 ✅ |
 | [FanGuard](https://github.com/Shlok337/fanguard-vibration-monitor) | Detects a failing fan or motor from rising vibration (MPU6050, RMS, learned baseline) | 30 ✅ |
 | [ColdChain](https://github.com/Shlok337/coldchain-temperature-logger) | Vaccine / medicine fridge logger: 2–8 °C alarm with grace time, RTC timestamps, report | 30 ✅ |
+| [SmartMedBox](https://github.com/Shlok337/smartmedbox-iot) | Medicine reminder that checks by weight whether the pill was taken and alerts the caretaker on WhatsApp / SMS; OTA updates | – |
 
 ### 🖥️ Software projects (Node.js + SQL)
 
