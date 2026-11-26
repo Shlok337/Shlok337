@@ -1,4 +1,4 @@
-﻿## Hi, I'm Shlok Sarsatti 👋
+## Hi, I'm Shlok Sarsatti 👋
 
 Final-year **Electronics & Communication Engineering** student at Vidyavardhaka College of Engineering, Mysuru (2023 – 2027).
 I build **ESP32 embedded systems** and **AI / NLP applications in Python**. My rule for every project is to keep the core
